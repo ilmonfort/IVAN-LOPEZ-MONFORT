@@ -13,11 +13,11 @@
 
 **Profesiones deseadas**
 
-|-| Desarrollo de plugins |-|
-|-| Ia especializada en sonido |-|
-|-| Desarrollador de apps moviles |-|
-|-| Reparacion de equipos |-|
-|-| Desarrollador web |-|
+| Desarrollo de plugins |
+| Ia especializada en sonido |
+| Desarrollador de apps moviles |
+| Reparacion de equipos |
+| Desarrollador web |
 
 ---
 
@@ -56,12 +56,12 @@
 
 **Habilidades**
 
-|-|gestion del tiempo|-|
-|-|escucha critica|-|
-|-|adaptabilidad|-|
-|-|dominio de entornos|-|
-|-|mantenimiento|-|
-|-|creatividad|-|
+|gestion del tiempo|
+|escucha critica|
+|adaptabilidad|
+|dominio de entornos|
+|mantenimiento|
+|creatividad|
 
 ---
 
